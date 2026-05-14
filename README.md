@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hey, I’m Riya Patel
 
-<!--
-**RiyaPatel2023/RiyaPatel2023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 B.Tech CSE Student | 🚀 Future Software Engineer | 🌱 Learning Every Day  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 About Me
+- 🎓 Computer Science Engineering Student  
+- 📚 Currently exploring:
+  - Machine Learning  
+  - Web Development  
+  - DBMS & Software Engineering  
+- 💡 Interested in creating useful and creative tech projects  
+- 🔥 Improving coding + communication skills every day  
+
+---
+
+## 🛠️ Tech Stack
+- 💻 Languages: C, C++, Python  
+- 🌐 Web: HTML, CSS  
+- 🗄️ Database: MySQL  
+- ⚡ Tools: Git, GitHub, VS Code  
+
+---
+
+## 📈 GitHub Goals
+- 🚀 Build real-world projects  
+- 📖 Learn Open Source Contribution  
+- 🧠 Improve problem-solving skills  
+- ⭐ Create projects that help others  
+
+---
+
+## ✨ Fun Fact
+> "Small progress every day leads to big results."  
+
+---
+
+## 📫 Connect With Me
+- GitHub: your-github-username  
+- LinkedIn: your-linkedin-link  
+
+---
+
+⭐ Thanks for visiting my profile — have a great day!
